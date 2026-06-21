@@ -5,6 +5,12 @@ class Bellit < Formula
   sha256 "953ec45f5194cbecf3fd2fa260d5fca0982c0c5b222c3f448063fc5a92d9d3f7"
   license "GPL-2.0-only"
 
+  bottle do
+    root_url "https://github.com/greyishsong/homebrew-bellit/releases/download/bellit-1.0.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "43cc9ba611e71a1a967b3a09c70db3f1c5c19eb5641f91a6bcfb4c87369f8bad"
+    sha256 cellar: :any,                 x86_64_linux: "81f10a6148a60966ee4d295b68610f012cfefd4de756586704732374c8d1c177"
+  end
+
   depends_on "cmake" => :build
   depends_on "llvm" => :build
   depends_on "ninja" => :build
