@@ -1,18 +1,27 @@
-# Greyishsong Bellit
+# Homebrew Tap for Bell It
 
-## How do I install these formulae?
+## Installation
 
-`brew install greyishsong/bellit/<formula>`
+```shell
+brew tap greyishsong/bellit
+brew install bellit
+```
 
-Or `brew tap greyishsong/bellit` and then `brew install <formula>`.
+Or install directly:
+
+```shell
+brew install greyishsong/bellit/bellit
+```
 
 Or, in a `brew bundle` `Brewfile`:
 
 ```ruby
 tap "greyishsong/bellit"
-brew "<formula>"
+brew "bellit"
 ```
 
 ## Documentation
 
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+Bell It source repository: <https://github.com/greyishsong/bellit>
+
+Homebrew documentation: <https://docs.brew.sh>
