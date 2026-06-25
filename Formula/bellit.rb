@@ -1,8 +1,8 @@
 class Bellit < Formula
   desc "Cross-platform CLI tool for sending desktop notifications"
   homepage "https://github.com/greyishsong/bellit"
-  url "https://github.com/greyishsong/bellit/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "953ec45f5194cbecf3fd2fa260d5fca0982c0c5b222c3f448063fc5a92d9d3f7"
+  url "https://github.com/greyishsong/bellit/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "683621f30299ad8ef9c7c7e79264cf4f4a2e9188a88b9187e9e37644ced91b12"
   license "GPL-2.0-only"
 
   bottle do
