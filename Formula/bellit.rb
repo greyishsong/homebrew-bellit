@@ -6,9 +6,9 @@ class Bellit < Formula
   license "GPL-2.0-only"
 
   bottle do
-    root_url "https://github.com/greyishsong/homebrew-bellit/releases/download/bellit-1.0.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "43cc9ba611e71a1a967b3a09c70db3f1c5c19eb5641f91a6bcfb4c87369f8bad"
-    sha256 cellar: :any,                 x86_64_linux: "81f10a6148a60966ee4d295b68610f012cfefd4de756586704732374c8d1c177"
+    root_url "https://github.com/greyishsong/homebrew-bellit/releases/download/bellit-1.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "3023578beb3bab4c36aa87dc7e42e6105ce65ed78773fa5d5168d32f3373f23a"
+    sha256 cellar: :any,                 x86_64_linux: "8168d9e021b34b68bf50aedc132b26e125fdf91804e792100b6819077570e28e"
   end
 
   depends_on "cmake" => :build
